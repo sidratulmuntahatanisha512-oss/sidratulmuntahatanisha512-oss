@@ -14,16 +14,16 @@
 
 </div>
 
----
-
-## About me
+--About me
 
 I'm a Statistics and Data Science student at Shahjalal University of Science and Technology (SUST), building toward a career as an end-to-end data scientist. I like taking a problem from raw data to a working model: collecting and cleaning data, modelling, evaluation and deployment.
 
 My foundation is statistics and mathematics, and I build on it with Python, SQL, machine learning and time series analysis, with a special interest in finance and forecasting.
 
 ---
+-
 
+## 
 ## 💻 Developer skills
 
 <p>
