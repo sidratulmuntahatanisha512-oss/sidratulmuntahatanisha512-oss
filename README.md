@@ -116,7 +116,7 @@ My foundation is statistics and mathematics, and I build on it with Python, SQL,
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [MindSignal](https://github.com/sidratulmuntahatanisha512-oss/.vscode/mindsignal.py)
+### 🧠 [MindSignal](https://github.com/sidratulmuntahatanisha512-oss/sidratulmuntahatan512-oss/blob/main/.vscode/mindsignal.py)
 **Problem:** Understand how social media use affects student mental health.<br/>
 **Data:** Student survey data. _Add the sample size here._<br/>
 **Method:** ML pipeline from data cleaning and EDA to modelling and evaluation.<br/>
