@@ -1,8 +1,7 @@
 ## Hi there 👋
-
 <!-- Colour palette: pistachio #93C572 · cream #FAF5E6 · burgundy #6D1A2B -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=93C572&height=190&section=header&text=Hi%2C%20I%27m%20Tanisha%20%F0%9F%91%8B&fontSize=44&fontColor=6D1A2B&fontAlignY=38&desc=Statistics%20%26%20Data%20Science%20Student%20%C2%B7%20SUST&descSize=18&descColor=4A0F1C&descAlignY=60" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=93C572&height=190&section=header&text=Hi%2C%20I%20am%20Tanisha&fontSize=44&fontColor=6D1A2B&fontAlignY=38&desc=Statistics%20and%20Data%20Science%20Student%20at%20SUST&descSize=18&descColor=4A0F1C&descAlignY=60" width="100%" alt="header"/>
 
 <div align="center">
 
@@ -14,16 +13,16 @@
 
 </div>
 
---About me
+---
+
+## About me
 
 I'm a Statistics and Data Science student at Shahjalal University of Science and Technology (SUST), building toward a career as an end-to-end data scientist. I like taking a problem from raw data to a working model: collecting and cleaning data, modelling, evaluation and deployment.
 
 My foundation is statistics and mathematics, and I build on it with Python, SQL, machine learning and time series analysis, with a special interest in finance and forecasting.
 
 ---
--
 
-## 
 ## 💻 Developer skills
 
 <p>
@@ -163,6 +162,5 @@ _More projects coming soon._
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=93C572&height=110&section=footer" width="100%" alt="footer"/><!--
-**sidratulmuntahatanisha512-oss/sidratulmuntahatanisha512-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=93C572&height=110&section=footer" width="100%" alt="footer"/>
 
