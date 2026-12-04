@@ -159,8 +159,8 @@ My foundation is statistics and mathematics, and I build on it with Python, SQL,
 ![SQL](https://img.shields.io/badge/SQL-93C572?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-6D1A2B?style=flat-square) ![Teamwork](https://img.shields.io/badge/Teamwork-93C572?style=flat-square)
 
 </td>
-</tr>
-</table>
+<td width="50%" valign="top">
+
 
 _More projects coming soon._
 
