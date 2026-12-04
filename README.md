@@ -137,8 +137,6 @@ My foundation is statistics and mathematics, and I build on it with Python, SQL,
 ![Python](https://img.shields.io/badge/Python-6D1A2B?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-93C572?style=flat-square) ![EDA](https://img.shields.io/badge/EDA-6D1A2B?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎓 [Curriculum Skill Gap System](https://github.com/YOUR-USERNAME/statistics-career-skill-gap-db)
