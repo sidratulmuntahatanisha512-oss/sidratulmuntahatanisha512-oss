@@ -111,7 +111,7 @@ const tanisha = {
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 [AI and Digital Healthcare Availability Across Bangladesh](https://github.com/sidratulmuntahatanisha512-oss/ai-digital-healthcare-access-bangladesh)
+### 🏥 [AI and Digital Healthcare Availability Across Bangladesh](https://github.com/sidratulmuntahatanisha512-oss/AI_Digital_healthcare_avaibility.git)
 **Problem:** Do urban and rural people get equal access to AI-based and digital healthcare?<br/>
 **Data:** Observed data gathered and merged from sources all over the web and from real circumstances.<br/>
 **Method:** End-to-end pipeline: data collection, feature engineering, statistical analysis, statistical modeling, statistical testing, model training and evaluation.<br/>
