@@ -1,4 +1,4 @@
-## Hi there 👋
+_## Hi there 👋
 <!-- Colour palette: pistachio #93C572 · cream #FAF5E6 · burgundy #6D1A2B -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=93C572&height=190&section=header&text=Hi%2C%20I%20am%20Tanisha&fontSize=44&fontColor=6D1A2B&fontAlignY=38&desc=Statistics%20and%20Data%20Science%20Student%20at%20SUST&descSize=18&descColor=4A0F1C&descAlignY=60" width="100%" alt="header"/>
@@ -105,6 +105,18 @@ My foundation is statistics and mathematics, and I build on it with Python, SQL,
 <tr>
 <td width="50%" valign="top">
 
+### 📈 [AI and Digital healthcare avaibility all over Bangladesh](https://github.com/YOUR-USERNAME/eurusd-direction-prediction)
+**Problem:**Do urban and rural people are getting enough Ai based and Digital healthcare equally .<br/>
+**Data:** merge and gathering observed data from all over the web and circumstances.<br/>
+**Method:** End-to-end pipeline: data collection, feature engineering, statistical analysis, statistical modeling, statistical testing, model training and evaluation.<br/>
+**Result:** _Urban and Rural peaple are not getting enough healthcare which are based on Ai and digital healthcare, because of lack of Ai literacy._
+
+![Python](https://img.shields.io/badge/Python-6D1A2B?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-93C572?style=flat-square) ![ML](https://img.shields.io/badge/Machine%20Learning-6D1A2B?style=flat-square) ![Time Series](https://img.shields.io/badge/Time%20Series-93C572?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+
 ### 📈 [EUR/USD Direction Prediction](https://github.com/YOUR-USERNAME/eurusd-direction-prediction)
 **Problem:** Predict whether EUR/USD will move up or down in the next hour.<br/>
 **Data:** Hourly OHLCV price data plus incident and event features in a SQL-backed feature schema.<br/>
@@ -120,7 +132,7 @@ My foundation is statistics and mathematics, and I build on it with Python, SQL,
 **Problem:** Understand how social media use affects student mental health.<br/>
 **Data:** Student survey data. _Add the sample size here._<br/>
 **Method:** ML pipeline from data cleaning and EDA to modelling and evaluation.<br/>
-**Result:** _Add your key insight here._
+**Result:** _variables are significant. Over use of mobile phone has bad effect on students._
 
 ![Python](https://img.shields.io/badge/Python-6D1A2B?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-93C572?style=flat-square) ![EDA](https://img.shields.io/badge/EDA-6D1A2B?style=flat-square)
 
@@ -164,3 +176,4 @@ _More projects coming soon._
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=93C572&height=110&section=footer" width="100%" alt="footer"/>
 
+_
