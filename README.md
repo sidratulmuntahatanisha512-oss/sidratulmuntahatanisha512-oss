@@ -157,15 +157,6 @@ const tanisha = {
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [Darkstore DB](https://github.com/sidratulmuntahatanisha512-oss/darkstore-qcommerce-database)
-**Problem:** Design the data backend for a quick-commerce (Q-commerce) darkstore.<br/>
-**Data:** Products, inventory, orders and deliveries.<br/>
-**Method:** Normalized relational schema built as a DBMS course group project.
-
-![SQL](https://img.shields.io/badge/SQL-6D1A2B?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-F3EAD2?style=flat-square) ![Teamwork](https://img.shields.io/badge/Teamwork-6D1A2B?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
 
 _More projects coming soon._
 
