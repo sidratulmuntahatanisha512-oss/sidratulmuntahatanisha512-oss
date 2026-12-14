@@ -145,7 +145,7 @@ const tanisha = {
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [Curriculum Skill Gap System](https://github.com/sidratulmuntahatanisha512-oss/statistics-career-skill-gap-db)
+### 🎓 [Curriculum Skill Gap System](https://github.com/sidratulmuntahatanisha512-oss/sql_query/blob/main/career_curriculum_db.sql)
 **Problem:** Show which career skills a statistics curriculum covers and where the gaps are.<br/>
 **Data:** Courses, skills and career roles modelled as related tables.<br/>
 **Method:** Relational database design with queries for career mapping and skill gap analysis.
