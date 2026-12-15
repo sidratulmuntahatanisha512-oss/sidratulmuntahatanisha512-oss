@@ -1,6 +1,6 @@
 <!-- Palette: burgundy #6D1A2B · deep burgundy #4A0F1C · cream #FAF5E6 · soft cream #F3EAD2 -->
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=38&desc=Statistics%20Student%20at%20SUST&descSize=18&descColor=F3EAD2&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=straight&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=38&desc=Statistics%20Student%20at%20SUST&descSize=18&descColor=F3EAD2&descAlignY=58" width="100%" alt="header"/>
 
 ## 🍷 About Me
 
