@@ -1,5 +1,5 @@
 <!-- Palette: burgundy #6D1A2B · deep burgundy #4A0F1C · cream #FAF5E6 · soft cream #F3EAD2 -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=40&desc=Statistics%20and%20Data%20Science%20%7C%20Department%20of%20Statistics%2C%20SUST&descSize=18&descAlignY=68" width="100%" alt="Sidratul Muntaha Tanisha, Statistics and Data Science, Department of Statistics, SUST"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=40&desc=Statistics%20%20%7C%20Department%20of%20Statistics%2C%20SUST&descSize=18&descAlignY=68" width="100%" alt="Sidratul Muntaha Tanisha, Statistics and Data Science, Department of Statistics, SUST"/>
 
 ## 🍷 About Me
 
