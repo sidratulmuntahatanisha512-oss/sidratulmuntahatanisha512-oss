@@ -1,13 +1,13 @@
 <!-- Palette: burgundy #6D1A2B · deep burgundy #4A0F1C · cream #FAF5E6 · soft cream #F3EAD2 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=38&desc=Statistics%20and%20Data%20Science%20Student%20at%20SUST&descSize=18&descColor=F3EAD2&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=38&desc=Statistics%20Student%20at%20SUST&descSize=18&descColor=F3EAD2&descAlignY=58" width="100%" alt="header"/>
 
 ## 🍷 About Me
 
 ```js
 const tanisha = {
   name:       "Sidratul Muntaha Tanisha",
-  role:       "Statistics and Data Science Student",
+  role:       "Statistics Student",
   university: "Shahjalal University of Science and Technology (SUST)",
   location:   "Sylhet, Bangladesh",
   building:   "End-to-end ML projects, from raw data to deployment",
