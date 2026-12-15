@@ -1,7 +1,14 @@
 <!-- Palette: burgundy #6D1A2B · deep burgundy #4A0F1C · cream #FAF5E6 · soft cream #F3EAD2 -->
 
-<img src="https://capsule-render.vercel.app/api?type=straight&color=6D1A2B&height=200&section=header&text=Sidratul%20Muntaha%20Tanisha&fontSize=42&fontColor=FAF5E6&fontAlignY=38&desc=Statistics%20Student%20at%20SUST&descSize=18&descColor=F3EAD2&descAlignY=58" width="100%" alt="header"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <rect width="900" height="200" fill="#6D1A2B"/>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <text x="450" y="78" font-size="40" font-weight="bold" fill="#FAF5E6">Sidratul Muntaha Tanisha</text>
+    <rect x="250" y="102" width="400" height="4" fill="#F3EAD2"/>
+    <text x="450" y="140" font-size="20" fill="#F3EAD2">Department of Statistics</text>
+    <text x="450" y="170" font-size="17" fill="#F3EAD2">Shahjalal University of Science and Technology</text>
+  </g>
+</svg>
 ## 🍷 About Me
 
 ```js
