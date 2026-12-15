@@ -1,5 +1,5 @@
 <!-- Palette: burgundy #6D1A2B · deep burgundy #4A0F1C · cream #FAF5E6 · soft cream #F3EAD2 -->
-
+<img src="./header.svg" width="100%" alt="Sidratul Muntaha Tanisha, Department of Statistics, Shahjalal University of Science and Technology"/>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
   <rect width="900" height="200" fill="#6D1A2B"/>
   <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
@@ -9,6 +9,7 @@
     <text x="450" y="170" font-size="17" fill="#F3EAD2">Shahjalal University of Science and Technology</text>
   </g>
 </svg>
+
 ## 🍷 About Me
 
 ```js
